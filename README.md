@@ -157,7 +157,7 @@ pip install -r requirements.txt
 - The images of this dataset are taken in a controlled lab environment. Fine-tune on real field images for robust deployment in real-world agricultural   environments
 - Add GradCAM visualizations showing which leaf regions the model focuses on
 - Deploy as mobile app for field use
-- Experiment with EfficientNet-B7 for potentially higher accuracy
+- Experiment with EfficientNet-B7 or other latest version of popular CNN models for potentially higher accuracy
 
 ---
 
