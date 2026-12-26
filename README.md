@@ -144,7 +144,7 @@ pip install -r requirements.txt
 ## 🔬 Key Findings
 
 - **Perfect F1 (1.00)** on 19 out of 38 classes
-- Train/Val gap < 0.4% — no overfitting
+- Validation accuracy (99.28%) is slightly higher than training accuracy (98.95%, measured with augmentation and dropout active) — no overfitting
 - Model size only 71MB.
 - Trained for all 15 epochs; best validation accuracy came in the last one
 
