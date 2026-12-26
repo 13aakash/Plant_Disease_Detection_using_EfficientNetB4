@@ -16,8 +16,9 @@ Achieves **99.30% test accuracy** across 38 plant disease classes.
 | Classes | 38 |
 | Train Images | 43,444 |
 | Test Images | 5,431 |
-| Model Size | 71 MB |
-
+| Model Size | 74 MB |
+Trained weights (best_model.pth, 74 MB) are not included in the repo. Run the notebook to regenerate them.
+Full per-class precision/recall/F1/support: outputs/classification_report.txt
 ---
 
 ## 🏗️ Workflow & Design Decisions
