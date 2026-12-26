@@ -26,13 +26,12 @@ Achieves **99.30% test accuracy** across 38 plant disease classes.
 Used the PlantVillage dataset with 38 disease classes across 14 crop species 
 (~54K images). It is the most widely used benchmark for plant disease detection, 
 making results directly comparable to published research. The dataset comes 
-pre-split into train (43K) and val (10K). Since no test split existed, the val 
+pre-split into train (43K) and val (~11K). Since no test split existed, the val 
 set was divided 50/50 into val and test using stratified splitting to ensure 
 equal class representation in both.
 
 ### 2. Backbone — EfficientNet-B4
-Chose EfficientNet-B4 over other architectures because it achieves the best 
-accuracy-to-size tradeoff. It was pre-trained on ImageNet (1.2M images, 1000 
+EfficientNet-B4 offers a strong accuracy-to-size tradeoff. It was pre-trained on ImageNet (1.2M images, 1000 
 classes), giving it strong low-level feature detectors (edges, textures, shapes) 
 that transfer well to plant leaf images. The model outputs 1792-dimensional 
 feature vectors which are passed to a custom classification head.
@@ -145,22 +144,17 @@ pip install -r requirements.txt
 ## 🔬 Key Findings
 
 - **Perfect F1 (1.00)** on 19 out of 38 classes
-- **Hardest class**: Corn Cercospora Leaf Spot (F1=0.92) — visually similar 
-  to Northern Leaf Blight
 - Train/Val gap < 0.4% — no overfitting
-- Model size only 71MB
+- Model size only 71MB.
 - Trained for all 15 epochs; best validation accuracy came in the last one
 
 ---
 
 ## 🔮 Future Improvements
-- The images of this dataset are taken in a controlled lab environment. Fine-tune on real field images for robust deployment in real-world agricultural   environments
+- The images of this dataset are taken in a controlled lab environment. Fine-tune on real field images for deployment in real-world agricultural environments
+- Build a Gradio web app for image upload and prediction
 - Add GradCAM visualizations showing which leaf regions the model focuses on
 - Deploy as mobile app for field use
 - Experiment with EfficientNet-B7 or other latest version of popular CNN models for potentially higher accuracy
 
 ---
-
-## 📄 License
-
-GPL-2.0 (inherited from PlantVillage dataset)
