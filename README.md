@@ -48,9 +48,8 @@ forgetting of pretrained features.
 ### 4. Custom Classifier Head
 The original ImageNet head (1000 classes) is replaced with:
 `1792 → Dropout(0.4) → Linear(512) → GELU → Dropout(0.3) → Linear(38)`
-GELU activation is used because it is smoother than ReLU and works better with 
-pretrained transformer-style features. Two dropout layers prevent overfitting 
-on the relatively small training set.
+GELU activation is used because it is smoother than ReLU. 
+Two dropout layers prevent overfitting on the relatively small training set.
 
 ### 5. Training Strategy
 - **AdamW** with weight decay (1e-4) — better regularization than Adam
@@ -96,7 +95,7 @@ Linear(512 → 38)
 
 ![Training Curves](outputs/training_curves.png)
 
-## 🔥 Confusion Matrix
+## 🔥 Confusion Matrix (20 most frequent test classes)
 
 ![Confusion Matrix](outputs/confusion_matrix.png)
 
@@ -149,14 +148,13 @@ pip install -r requirements.txt
 - **Hardest class**: Corn Cercospora Leaf Spot (F1=0.92) — visually similar 
   to Northern Leaf Blight
 - Train/Val gap < 0.4% — no overfitting
-- Model size only 71MB — 8x smaller than CLIP version (581MB)
-- Converged in all 15 epochs with consistent improvement
+- Model size only 71MB
+- Trained for all 15 epochs; best validation accuracy came in the last one
 
 ---
 
 ## 🔮 Future Improvements
 - The images of this dataset are taken in a controlled lab environment. Fine-tune on real field images for robust deployment in real-world agricultural   environments
-- Test on real farm images (not controlled lab backgrounds)
 - Add GradCAM visualizations showing which leaf regions the model focuses on
 - Deploy as mobile app for field use
 - Experiment with EfficientNet-B7 for potentially higher accuracy
