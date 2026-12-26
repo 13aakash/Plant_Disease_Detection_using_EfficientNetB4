@@ -144,7 +144,7 @@ pip install -r requirements.txt
 
 ## 🔬 Key Findings
 
-- **Perfect F1 (1.00)** on 18 out of 38 classes
+- **Perfect F1 (1.00)** on 19 out of 38 classes
 - **Hardest class**: Corn Cercospora Leaf Spot (F1=0.92) — visually similar 
   to Northern Leaf Blight
 - Train/Val gap < 0.4% — no overfitting
