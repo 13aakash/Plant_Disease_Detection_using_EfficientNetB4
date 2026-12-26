@@ -159,3 +159,8 @@ pip install -r requirements.txt
 - Experiment with EfficientNet-B7 or other latest version of popular CNN models for potentially higher accuracy
 
 ---
+
+## 📄 Acknowledgements
+
+Dataset: PlantVillage (Hughes & Salathé, 2015, arXiv:1511.08060), used via the Kaggle copy
+[`mohitsingh1804/plantvillage`](https://www.kaggle.com/datasets/mohitsingh1804/plantvillage) (GPL-2.0).
