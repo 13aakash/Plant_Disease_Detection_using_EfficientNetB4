@@ -17,8 +17,9 @@ Achieves **99.30% test accuracy** across 38 plant disease classes.
 | Train Images | 43,444 |
 | Test Images | 5,431 |
 | Model Size | 74 MB |
+---
 Trained weights (best_model.pth, 74 MB) are not included in the repo. Run the notebook to regenerate them.
-Full per-class precision/recall/F1/support: outputs/classification_report.txt
+Full per-class precision/recall/F1/support: ~outputs/classification_report.txt~
 ---
 
 ## 🏗️ Workflow & Design Decisions
@@ -146,7 +147,7 @@ pip install -r requirements.txt
 
 - **Perfect F1 (1.00)** on 19 out of 38 classes
 - Validation accuracy (99.28%) is slightly higher than training accuracy (98.95%, measured with augmentation and dropout active) — no overfitting
-- Model size only 71MB.
+- Model size only 74MB.
 - Trained for all 15 epochs; best validation accuracy came in the last one
 
 ---
