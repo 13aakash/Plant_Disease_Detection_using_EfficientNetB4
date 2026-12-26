@@ -1,0 +1,10 @@
+*.pth
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+/content/
+/kaggle/working/
+*.json
+!class_names.json
+!treatment_map.json
